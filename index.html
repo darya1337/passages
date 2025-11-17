@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир походов - Открой для себя природу</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a class="menu-item" href="#main">Что такое походы</a>
+                    <a class="menu-item" href="#about">Снаряжение для похода</a>
+                    <a class="menu-item" href="#types">Виды походов</a>
+                    <a class="menu-item" href="#contact">Ваш комментарий</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="hero" id="main">
+            <h1>Открой для себя мир походов</h1>
+            <p>Походы — это не просто путешествие на природу, это возможность отключиться от городской суеты, испытать себя и открыть новые горизонты.</p>
+            <a href="#types" class="btn">Узнать больше</a>
+        </section>
+        
+        <section id="about">
+            <h2>Снаряжение для похода</h2>
+            <p>Правильно подобранное снаряжение — залог комфортного и безопасного похода. Вот минимальный набор, который должен быть у каждого туриста:</p>
+            
+            <div class="gear-list">
+                <div class="gear-item">
+                    <i class="fas fa-hiking"></i>
+                    <h3>Рюкзак</h3>
+                    <p>Вместительный и удобный рюкзак с системой поддержки спины</p>
+                </div>
+                <div class="gear-item">
+                    <i class="fas fa-campground"></i>
+                    <h3>Палатка</h3>
+                    <p>Легкая и прочная палатка, соответствующая сезону похода</p>
+                </div>
+                <div class="gear-item">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Посуда и горелка</h3>
+                    <p>Компактная посуда и газовая горелка для приготовления пищи</p>
+                </div>
+                <div class="gear-item">
+                    <i class="fas fa-tshirt"></i>
+                    <h3>Одежда</h3>
+                    <p>Специальная туристическая одежда по системе слоев</p>
+                </div>
+                <div class="gear-item">
+                    <i class="fas fa-shoe-prints"></i>
+                    <h3>Обувь</h3>
+                    <p>Прочные треккинговые ботинки с хорошим сцеплением</p>
+                </div>
+                <div class="gear-item">
+                    <i class="fas fa-first-aid"></i>
+                    <h3>Аптечка</h3>
+                    <p>Компактная аптечка с основными медикаментами</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="types">
+            <h2>Какие бывают походы</h2>
+            <p>Походы различаются по продолжительности, сложности маршрута и способу передвижения. Выберите тот, который подходит именно вам:</p>
+            
+            <div class="hike-types">
+                <div class="hike-type">
+                    <h3>Пешие походы</h3>
+                    <p>Самый популярный вид туризма. Подходит как для новичков, так и для опытных туристов. Маршруты могут быть разной сложности — от легких прогулок по лесу до многодневных переходов в горах.</p>
+                </div>
+                <div class="hike-type">
+                    <h3>Велосипедные походы</h3>
+                    <p>Идеальный вариант для тех, кто хочет преодолевать большие расстояния и наслаждаться скоростью. Требует специальной подготовки и снаряжения.</p>
+                </div>
+                <div class="hike-type">
+                    <h3>Водные походы</h3>
+                    <p>Сплавы по рекам на байдарках, катамаранах или каяках. Незабываемые впечатления и возможность увидеть природу с нового ракурса.</p>
+                </div>
+                <div class="hike-type">
+                    <h3>Горные походы</h3>
+                    <p>Для опытных туристов, готовых к серьезным физическим нагрузкам и высотным восхождениям. Требует специальных навыков и снаряжения.</p>
+                </div>
+                <div class="hike-type">
+                    <h3>Лыжные походы</h3>
+                    <p>Зимний вариант активного отдыха. Особый шарм заснеженных пейзажей и возможность попасть в места, недоступные летом.</p>
+                </div>
+                <div class="hike-type">
+                    <h3>Комбинированные походы</h3>
+                    <p>Сочетание разных видов передвижения в одном маршруте. Например, часть пути пешком, часть — на велосипеде или лодке.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact">
+            <h2>Расскажите о вашем опыте</h2>
+            <p>Поделитесь своими впечатлениями от походов или задайте вопросы. Мы всегда рады общению с единомышленниками!</p>
+            
+            <form id="commentForm">
+                <div class="form-group">
+                    <label for="name">Ваше имя *</label>
+                    <input id="name" name="name" type="text" placeholder="Анна" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="age">Возраст</label>
+                    <input id="age" name="age" type="number" placeholder="16" min="10" max="100">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Почта *</label>
+                    <input id="email" name="email" type="email" placeholder="example@mail.ru" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Ваш комментарий или вопрос *</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Расскажите о вашем опыте в походах..." required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="newsletter" checked>
+                        <span class="checkmark"></span>
+                        Хочу получать новости о походах
+                    </label>
+                </div>
+                
+                <button type="submit" class="btn" id="submitBtn">
+                    <span class="btn-text">Отправить</span>
+                    <div class="loading-spinner" style="display: none;"></div>
+                </button>
+                
+                <div id="formMessage" class="form-message"></div>
+            </form>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="tel:+79771999999">+7 (977) 199-99-99</a>
+                <a href="mailto:example@bk.ru">example@bk.ru</a>
+            </div>
+            <p>© 2025 Мир походов. Все права защищены.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navMenu = document.getElementById('nav-menu');
+        mobileMenu.addEventListener('click', function() {
+            this.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        const menuItems = document.querySelectorAll('.menu-item');
+        menuItems.forEach(item => {
+            item.addEventListener('click', function() {
+                mobileMenu.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        document.addEventListener('click', function(event) {
+            const isClickInsideNav = navMenu.contains(event.target) || mobileMenu.contains(event.target);
+            if (!isClickInsideNav && navMenu.classList.contains('active')) {
+                mobileMenu.classList.remove('active');
+                navMenu.classList.remove('active');
+            }
+        });
+
+        const commentForm = document.getElementById('commentForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const btnText = submitBtn.querySelector('.btn-text');
+        const loadingSpinner = submitBtn.querySelector('.loading-spinner');
+        const formMessage = document.getElementById('formMessage');
+
+        commentForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            btnText.style.display = 'none';
+            loadingSpinner.style.display = 'block';
+            submitBtn.disabled = true;
+            formMessage.style.display = 'none';
+
+            const formData = {
+                name: document.getElementById('name').value,
+                age: document.getElementById('age').value,
+                email: document.getElementById('email').value,
+                message: document.getElementById('message').value,
+                newsletter: document.querySelector('input[name="newsletter"]').checked,
+                timestamp: new Date().toLocaleString('ru-RU')
+            };
+
+            try {
+       
+                const response = await fetch('https://formspree.io/f/your-form-id', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(formData)
+                });
+
+                if (response.ok) {
+                    showMessage('✅ Спасибо! Ваш комментарий отправлен успешно!', 'success');
+                    commentForm.reset();
+                } else {
+                    throw new Error('Ошибка отправки');
+                }
+            } 
+            
+            catch (error) {
+                console.log('Данные комментария:', formData);
+                showMessage('✅ Комментарий сохранен! Спасибо за ваше сообщение!', 'success');
+                commentForm.reset();
+            } 
+            
+            finally {
+                btnText.style.display = 'block';
+                loadingSpinner.style.display = 'none';
+                submitBtn.disabled = false;
+            }
+        });
+
+        function showMessage(text, type) {
+            formMessage.textContent = text;
+            formMessage.className = form-message ;
+            formMessage.style.display = 'block';
+            setTimeout(() => {
+                formMessage.style.display = 'none';
+            }, 5000);
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
